@@ -1,9 +1,9 @@
 
-# PhotoPicker
-[![CircleCI](https://circleci.com/gh/donglua/PhotoPicker/tree/master.svg?style=svg)](https://circleci.com/gh/donglua/PhotoPicker/tree/master)
-[![Build Status](https://travis-ci.org/donglua/PhotoPicker.svg?branch=master)](https://travis-ci.org/donglua/PhotoPicker)
-[![Android Arsenal](https://img.shields.io/badge/Android%20Arsenal-PhotoPicker-green.svg?style=flat)](https://android-arsenal.com/details/1/2091)
-[ ![Download](https://api.bintray.com/packages/donglua/maven/PhotoPicker/images/download.svg) ](https://bintray.com/donglua/maven/PhotoPicker/_latestVersion)
+# chrisennsdotcom
+[![CircleCI](https://circleci.com/gh/donglua/chrisennsdotcom/tree/master.svg?style=svg)](https://circleci.com/gh/donglua/chrisennsdotcom/tree/master)
+[![Build Status](https://travis-ci.org/donglua/chrisennsdotcom.svg?branch=master)](https://travis-ci.org/donglua/chrisennsdotcom)
+[![Android Arsenal](https://img.shields.io/badge/Android%20Arsenal-chrisennsdotcom-green.svg?style=flat)](https://android-arsenal.com/details/1/2091)
+[ ![Download](https://api.bintray.com/packages/donglua/maven/chrisennsdotcom/images/download.svg) ](https://bintray.com/donglua/maven/chrisennsdotcom/_latestVersion)
 [![API](https://img.shields.io/badge/API-10%2B-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=14)
 
 ---
@@ -14,7 +14,7 @@
 ![](http://ogkb67oc8.bkt.clouddn.com/F028B942CF5978D900B15033941478B7.jpg?imageView2/2/w/250/)
 
 <p style="float:left;">
- <a href="https://play.google.com/store/apps/details?id=me.iwf.PhotoPickerDemo&utm_source=global_co&utm_medium=prtnr&utm_content=Mar2515&utm_campaign=PartBadge&pcampaignid=MKT-AC-global-none-all-co-pr-py-PartBadges-Oct1515-1">
+ <a href="https://play.google.com/store/apps/details?id=me.iwf.chrisennsdotcomDemo&utm_source=global_co&utm_medium=prtnr&utm_content=Mar2515&utm_campaign=PartBadge&pcampaignid=MKT-AC-global-none-all-co-pr-py-PartBadges-Oct1515-1">
  <img HEIGHT="80" WIDTH="270" alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" />
  </a>
 </p>
@@ -27,7 +27,7 @@
 
 ```groovy
 dependencies {
-    compile 'me.iwf.photopicker:PhotoPicker:0.9.12@aar'
+    compile 'me.iwf.chrisennsdotcom:chrisennsdotcom:0.9.12@aar'
     
     compile 'com.android.support:appcompat-v7:23.4.0'
     compile 'com.android.support:recyclerview-v7:23.4.0'
@@ -42,12 +42,12 @@ dependencies {
 
 ### Pick Photo
 ```java
-PhotoPicker.builder()
+chrisennsdotcom.builder()
     .setPhotoCount(9)
     .setShowCamera(true)
     .setShowGif(true)
     .setPreviewEnabled(false)
-    .start(this, PhotoPicker.REQUEST_CODE);
+    .start(this, chrisennsdotcom.REQUEST_CODE);
 ```
 
 ### Preview Photo
@@ -67,10 +67,10 @@ PhotoPreview.builder()
 @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
   super.onActivityResult(requestCode, resultCode, data);
 
-  if (resultCode == RESULT_OK && requestCode == PhotoPicker.REQUEST_CODE) {
+  if (resultCode == RESULT_OK && requestCode == chrisennsdotcom.REQUEST_CODE) {
     if (data != null) {
       ArrayList<String> photos = 
-          data.getStringArrayListExtra(PhotoPicker.KEY_SELECTED_PHOTOS);
+          data.getStringArrayListExtra(chrisennsdotcom.KEY_SELECTED_PHOTOS);
     }
   }
 }
@@ -88,11 +88,11 @@ PhotoPreview.builder()
     >
     ...
     
-    <activity android:name="me.iwf.photopicker.PhotoPickerActivity"
+    <activity android:name="me.iwf.chrisennsdotcom.chrisennsdotcomActivity"
       android:theme="@style/Theme.AppCompat.NoActionBar" 
        />
 
-    <activity android:name="me.iwf.photopicker.PhotoPagerActivity"
+    <activity android:name="me.iwf.chrisennsdotcom.PhotoPagerActivity"
       android:theme="@style/Theme.AppCompat.NoActionBar"/>
     
   </application>
