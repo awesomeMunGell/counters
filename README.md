@@ -1,5 +1,5 @@
 
-# chrisennsdotcom
+# didactic
 [![CircleCI](https://circleci.com/gh/donglua/chrisennsdotcom/tree/master.svg?style=svg)](https://circleci.com/gh/donglua/chrisennsdotcom/tree/master)
 [![Build Status](https://travis-ci.org/donglua/chrisennsdotcom.svg?branch=master)](https://travis-ci.org/donglua/chrisennsdotcom)
 [![Android Arsenal](https://img.shields.io/badge/Android%20Arsenal-chrisennsdotcom-green.svg?style=flat)](https://android-arsenal.com/details/1/2091)
